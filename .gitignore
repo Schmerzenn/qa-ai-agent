@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+/runtime/
+/dashboard/dist/
+/dashboard/dist-local/
+/test-results/
+/playwright-report/
+*.log
+*.zip
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+coverage/

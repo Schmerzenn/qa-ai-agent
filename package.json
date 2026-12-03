@@ -1,0 +1,23 @@
+{
+  "name": "qa-ai-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local AI-assisted UI and GET API testing workspace",
+  "license": "ISC",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "workspace:setup": "node scripts/setup-local.cjs",
+    "workspace": "node local-workspace/server.mjs",
+    "workspace:test": "node --test local-workspace/tests/*.test.mjs",
+    "start": "node local-workspace/server.mjs",
+    "test": "node --test local-workspace/tests/*.test.mjs",
+    "build": "npm --prefix dashboard run build:local",
+    "demo:api": "node examples/api-demo/server.cjs",
+    "demo:api:test": "node --test examples/api-demo/test.cjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.1"
+  }
+}
